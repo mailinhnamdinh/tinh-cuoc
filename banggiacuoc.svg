@@ -2,7 +2,7 @@
 <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="green" x="0" y="0" width="600" height="400" viewbox = "0 0 600 400">
 	<rect x="0" y="0" width="600" height="400" fill = "none" />
 	
-	<path fill="none" id="Table_Vien" stroke="green" stroke-width="2" d="M5,15 a10,10 0,0,1 10,-10 h570 a10,10 1,0,1 10,10 v370 a10,10 0,0,1 -10,10 h-570 a10,10 1,0,1 -10,-10 v-370 "/>
+	<path fill="white" id="Table_Vien" stroke="green" stroke-width="2" d="M5,15 a10,10 0,0,1 10,-10 h570 a10,10 1,0,1 10,10 v370 a10,10 0,0,1 -10,10 h-570 a10,10 1,0,1 -10,-10 v-370 "/>
 	
 	<path fill="green" id="Table_Vien" stroke="green" stroke-width="2" d="M5,15 a10,10 0,0,1 10,-10 h570 a10,10 1,0,1 10,10 v70 h-590 v-70 "/>
 	
